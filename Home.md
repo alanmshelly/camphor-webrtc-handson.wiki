@@ -4,17 +4,15 @@
 
 ### ローカルサーバを立てる(ポート番号は自由)
 
-#### OSX/Linux
-python -m SimpleHTTPServer 8080
+python -m SimpleHTTPServer 8080 #python 2.X
+python -m http.server 8080 #python 3.X
 
 php -S localhost:8080
  * php 5.4以上、自分のIPアドレスを指定
 
 #### Windows
-python -m http.server 8080
-
-https://cesanta.com/products.shtml
- * 一番右のMeerkat - lightweight をダウンロードし、ソースコードが入っているフォルダーに入れて実行
+Mongoose サーバ（[ダウンロード](https://cesanta.com/cgi-bin/api.cgi?act=dl&id=HHIEHJBHSK8H56TT&os=win)）
+ * ソースコードが入っているフォルダーに入れて実行
 
 ### SkyWayの開発者登録
 
@@ -33,13 +31,7 @@ SkyWayのダッシュボードから払い出して下さい
 
 git clone https://github.com/alanmshelly/camphor-webrtc-handson.git
  * handsonブランチ：ハンズオン用のコード（こちらで作業して下さい）
- * gh-pagesブランチ：動くコード（参考までに）
-
-### TURNサーバについて
-
-ソースコードに記載のTURNサーバ接続用の情報は、ハンズオンのために用意したものです。  
-日常使いは出来ません。  
-予告なく停止します。  
+ * gh-pagesブランチ：動くコード（参考までに） 
 
 ### SkyWay開発ドキュメント（参考）
 
