@@ -13,7 +13,8 @@ php -S localhost:8080
 #### Windows
 python -m http.server 8080
 
-https://cesanta.com/products.shtml　一番右のMeerkat - lightweight をダウンロードし、ソースコードが入っているフォルダーに入れて実行
+https://cesanta.com/products.shtml
+ * 一番右のMeerkat - lightweight をダウンロードし、ソースコードが入っているフォルダーに入れて実行
 
 ### SkyWayの開発者登録
 
