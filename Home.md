@@ -29,11 +29,13 @@ SkyWayのダッシュボードから払い出して下さい
 
 ### ソースコードをcloneまたはダウンロード
 
+#### ソースコードをgit cloneでダウンロード
 git clone https://github.com/alanmshelly/camphor-webrtc-handson.git
  * handsonブランチ：ハンズオン用のコード（こちらで作業して下さい）
  * gh-pagesブランチ：動くコード（参考までに） 
 
-ソースコードのzipをダウンロード
+#### ソースコードのzipをダウンロード
+
 https://github.com/alanmshelly/camphor-webrtc-handson/archive/handson.zip
 
 ### SkyWay開発ドキュメント（参考）
