@@ -1,5 +1,6 @@
 ### リポジトリURL : https://github.com/alanmshelly/camphor-webrtc-handson
 
+### ハンズオン資料 : https://goo.gl/1QutLR
 ----
 
 ### ローカルサーバを立てる(ポート番号は自由)
