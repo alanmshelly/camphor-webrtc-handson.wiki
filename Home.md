@@ -33,6 +33,9 @@ git clone https://github.com/alanmshelly/camphor-webrtc-handson.git
  * handsonブランチ：ハンズオン用のコード（こちらで作業して下さい）
  * gh-pagesブランチ：動くコード（参考までに） 
 
+ソースコードのzipをダウンロード
+https://github.com/alanmshelly/camphor-webrtc-handson/archive/handson.zip
+
 ### SkyWay開発ドキュメント（参考）
 
 http://nttcom.github.io/skyway/docs/
