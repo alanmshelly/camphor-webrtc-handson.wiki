@@ -8,14 +8,15 @@
 
 ### ローカルサーバを立てる(ポート番号は自由)
 
-`python -m SimpleHTTPServer 8080`
- * python 2.X
+#### python 2.X
+ - `python -m SimpleHTTPServer 8080`
 
-`python -m http.server 8080`
- * python 3.X
+#### python 3.X
+ - `python -m http.server 8080`
 
-`php -S localhost:8080`
- * php 5.4以上、自分のIPアドレスを指定
+#### php
+ - `php -S localhost:8080`
+ - php 5.4以上、自分のIPアドレスを指定
 
 #### Windows
 Mongoose サーバ（[ダウンロード](https://cesanta.com/cgi-bin/api.cgi?act=dl&id=HHIEHJBHSK8H56TT&os=win)）
