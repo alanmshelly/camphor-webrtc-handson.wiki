@@ -5,10 +5,13 @@
 
 ### ローカルサーバを立てる(ポート番号は自由)
 
-python -m SimpleHTTPServer 8080 #python 2.X
-python -m http.server 8080 #python 3.X
+`python -m SimpleHTTPServer 8080`
+ * python 2.X
 
-php -S localhost:8080
+`python -m http.server 8080`
+ * python 3.X
+
+`php -S localhost:8080`
  * php 5.4以上、自分のIPアドレスを指定
 
 #### Windows
@@ -30,7 +33,7 @@ SkyWayのダッシュボードから払い出して下さい
 
 ### ソースコードをcloneまたはダウンロード
 
-#### ソースコードをgit cloneでダウンロード
+#### gitが入ってたらgit cloneでダウンロード
 git clone https://github.com/alanmshelly/camphor-webrtc-handson.git
  * handsonブランチ：ハンズオン用のコード（こちらで作業して下さい）
  * gh-pagesブランチ：動くコード（参考までに） 
